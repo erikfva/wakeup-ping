@@ -22,6 +22,11 @@ Call the php script with POST method with body:
     "Content-Type": "application/json"
   },
   "params": {
-    "ref": "main"
+    "ref": "main",
+    "inputs": {
+      "environment": "production",
+      "task": "deploy",
+      "debug": true
+    }
   }
 }
